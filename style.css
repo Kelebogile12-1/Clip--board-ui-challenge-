@@ -1,0 +1,109 @@
+.btn1 {
+
+    background-color: rgb(104, 218, 199);
+    border-radius: 50px   ;
+    border: none;
+    cursor: pointer;
+}
+
+.btn2 {
+
+    border-radius: 50px;
+    background-color: rgb(182, 170, 224);
+    border: none;
+    cursor: pointer;
+}
+
+ul {
+
+    justify-content: center;
+    display: flex;
+    list-style: none;
+    gap: 150px;
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+}
+
+.paragraph {
+    text-align: center;
+}
+
+.pict {
+    display: flex;
+    gap: 50px;
+    text-align: left;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+}
+
+.conta {
+    text-align: center;
+    gap: 30px;
+    background-image: url(./images/bg-header-desktop.png);
+
+
+}
+
+.let {
+    text-align: center;
+}
+
+.tim {
+    text-align: center;
+}
+
+.dull {
+    text-align: right;
+    cursor: pointer;
+}
+
+.btn {
+    text-align: center;
+
+}
+
+.clip {
+    text-align: center;
+
+}
+
+.device {
+    text-align: center;
+}
+
+.q {
+    display: flex;
+    gap: 150px;
+}
+
+.iner {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.a {
+    cursor: pointer;
+    
+
+}
+
+.a li:hover {
+    color: rgb(5, 196, 132);
+
+}
+
+.dull img:hover {
+    filter: sepia(100%) hue-rotate(120deg) saturate(800%);
+
+}
+.cell{
+    background-color:lightgrey;
+
+}
